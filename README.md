@@ -80,7 +80,7 @@ Led a four-member engineering project on a modular desert tree-planting vehicle.
 
 | Patent Title (English Translation) | Grant Number | Grant Date | Role |
 |---|---|---|---|
-| Track Drive Wheel and Intelligent Desert Seedling-Planting Vehicle | [CN120735864B](https://patents.google.com/patent/CN120735864A/zh) | Nov. 28, 2025 | First Inventor |
+| Track Drive Wheel and Intelligent Desert Seedling-Planting Vehicle | [CN120735864B](https://patents.google.com/patent/CN120735864B/zh) | Nov. 28, 2025 | First Inventor |
 | Dual-Purpose Seedling-Planting Device and Vehicle | [CN120731828B](https://patents.google.com/patent/CN120731828B/zh) | Nov. 18, 2025 | First Inventor |
 
 Patent numbers: ZL 2025 1 1249928.8 and ZL 2025 1 1266640.1.
