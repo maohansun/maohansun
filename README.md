@@ -20,7 +20,8 @@ Central South University, China
 Investigated the dependence of aging-direction sensitivity on circuit path states through transistor-level SPICE simulations. The proposed stage-level model correctly predicted the dominant aging direction in 316 of 320 held-out cases.
 
 [Published Article](https://doi.org/10.1109/ACCESS.2026.3753436) |
-[Research Data and Reproducibility Materials](https://doi.org/10.21227/f9f2-9s58)
+[Source Code and Reproducibility](https://github.com/maohansun/nor2-aging-direction) |
+[IEEE DataPort](https://doi.org/10.21227/f9f2-9s58)
 
 ### Characterization-History Dependence of Threshold-Voltage Sensitivity in NOR2 Gate Chains
 
@@ -32,6 +33,7 @@ Evaluated 96 circuit configurations against 480 full-SPICE reference delay incre
 
 The publicly available archive includes simulation netlists, Python analysis scripts, supplementary data, and reproducibility documentation.
 
+[Source Code and Reproducibility](https://github.com/maohansun/nor2-history-sensitivity) |
 [Zenodo](https://doi.org/10.5281/zenodo.23911543) |
 [IEEE DataPort](https://doi.org/10.21227/k9j4-p590)
 
