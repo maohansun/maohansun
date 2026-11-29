@@ -25,7 +25,7 @@ Investigated the dependence of aging-direction sensitivity on circuit path state
 
 ### Characterization-History Dependence of Threshold-Voltage Sensitivity in NOR2 Gate Chains
 
-**First and Corresponding Author | Open Research Data, 2026**
+ **Under Review at Microelectronics Reliability, 2026 | First and Corresponding Author**  Research data and reproducibility materials are openly available on Zenodo and IEEE DataPort.
 
 Investigated characterization-history-dependent threshold-voltage sensitivity in CMOS gate chains using 45 nm and 65 nm predictive technology models.
 
